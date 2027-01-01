@@ -1,0 +1,17 @@
+<resources>
+    <string name="tv_home">Home</string>
+    <string name="tv_search">Search</string>
+    <string name="tv_history">History</string>
+    <string name="tv_likes">Liked</string>
+    <string name="tv_queue">Queue</string>
+    <string name="tv_account">Account</string>
+    <string name="tv_login">Sign in to YouTube Music</string>
+    <string name="tv_logout">Sign out</string>
+    <string name="tv_hint">Song or artist</string>
+    <string name="tv_refresh">Retry</string>
+    <string name="tv_empty">No tracks here yet</string>
+    <string name="tv_pick">Choose a track</string>
+    <string name="tv_pause">Pause</string>
+    <string name="tv_play">Play</string>
+    <string name="tv_shuffle">Shuffle</string>
+</resources>

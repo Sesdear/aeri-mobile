@@ -1,0 +1,17 @@
+<resources>
+    <string name="tv_home">Главная</string>
+    <string name="tv_search">Поиск</string>
+    <string name="tv_history">История</string>
+    <string name="tv_likes">Любимое</string>
+    <string name="tv_queue">Очередь</string>
+    <string name="tv_account">Аккаунт</string>
+    <string name="tv_login">Войти в YouTube Music</string>
+    <string name="tv_logout">Выйти из аккаунта</string>
+    <string name="tv_hint">Трек или исполнитель</string>
+    <string name="tv_refresh">Обновить</string>
+    <string name="tv_empty">Здесь пока нет треков</string>
+    <string name="tv_pick">Выбери трек</string>
+    <string name="tv_pause">Пауза</string>
+    <string name="tv_play">Играть</string>
+    <string name="tv_shuffle">Вразброс</string>
+</resources>

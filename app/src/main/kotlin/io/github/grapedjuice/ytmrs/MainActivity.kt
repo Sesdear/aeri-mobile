@@ -44,6 +44,11 @@ class MainActivity : ComponentActivity() {
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        val tv = (resources.configuration.uiMode and android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+            android.content.res.Configuration.UI_MODE_TYPE_TELEVISION ||
+            packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK)
+        requestedOrientation = if (tv) android.content.pm.ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+            else android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         // Debug builds log any network or disk access on the main thread.
         if (BuildConfig.DEBUG) {
             StrictMode.setThreadPolicy(
@@ -79,7 +84,7 @@ class MainActivity : ComponentActivity() {
         }
         openInstallWindows()
         setContent {
-            AppScreen(model, player)
+            if (tv) TvScreen(model, player) else AppScreen(model, player)
         }
     }
 
